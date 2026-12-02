@@ -190,7 +190,7 @@ bool loadFont(sf::Font &font)
 // Input
 // ============================================================
 
-// Turns an SFML key into one of our own key constants
+// Turns an SFML key into one of our own key constants32
 int toGameKey(sf::Keyboard::Key code)
 {
     if (code == sf::Keyboard::Key::Up)
