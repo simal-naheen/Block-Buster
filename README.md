@@ -73,7 +73,7 @@ Only one can fall at a time.
 
 ## Project Files
 
-| File | Purpose |
+| File | Purpose  |
 |---|---|
 | `main.cpp` | The whole game |
 | `level.txt` | Brick layout (first line `8 10`, then 8 rows of numbers 0 to 3) |
